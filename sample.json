@@ -9,12 +9,14 @@
         },
         "age": {
             "type": "integer",
-            "description": "The age of the person"
+            "description": "The age of the person",
+            "minimum": 0
         },
         "email": {
             "type": "string",
             "format": "email",
-            "description": "The email address of the person"
+            "description": "The email address of the person",
+            "www": false
         }
     }
 }
